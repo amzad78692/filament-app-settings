@@ -1,0 +1,28 @@
+{
+    "name": "amzad78692/filament-app-settings",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Amzad78692\\FilamentAppSettings\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "amzad78692",
+            "email": "amzad.nnt@gmail.com"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {
+        "filament/filament": "^4.0",
+        "outerweb/settings": "^1.1"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Amzad78692\\FilamentAppSettings\\SettingServiceProvider"
+            ]
+        }
+    }
+}
